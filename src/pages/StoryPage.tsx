@@ -36,7 +36,7 @@ export const StoryPage: React.FC<StoryPageProps> = ({ onNavigate, onOpenEnquiry 
             </h2>
             <div className="space-y-4 text-sm sm:text-base text-[#4A4744] font-light leading-relaxed">
               <p>
-                At <strong>Immerse Lume</strong>, we believe that fragrance has the power to transform a space, evoke emotions and turn everyday rituals into cherished experiences.
+                At <strong>IMMERSE lume</strong>, we believe that fragrance has the power to transform a space, evoke emotions and turn everyday rituals into cherished experiences.
               </p>
               <p>
                 Inspired by the beauty of nature, the warmth of meaningful moments and the timeless appeal of elegant design, we create scented candles that bring together captivating fragrances and beautiful glass vessels.
@@ -51,7 +51,7 @@ export const StoryPage: React.FC<StoryPageProps> = ({ onNavigate, onOpenEnquiry 
             <div className="aspect-3/4 bg-[#EAE3D2] overflow-hidden shadow-xl border border-[#EAE3D2]">
               <img
                 src="/assets/images/hero_luxury_candle_interior_1793372721571.jpg"
-                alt="Immerse Lume Atmosphere"
+                alt="IMMERSE lume Atmosphere"
                 className="w-full h-full object-cover"
               />
             </div>
@@ -108,7 +108,7 @@ export const StoryPage: React.FC<StoryPageProps> = ({ onNavigate, onOpenEnquiry 
         <div className="relative aspect-21/9 w-full bg-[#1C1B1A] overflow-hidden shadow-xl">
           <img
             src="/assets/images/hero_luxury_candle_interior_1793372721571.jpg"
-            alt="Immerse Lume Interior"
+            alt="IMMERSE lume Interior"
             className="w-full h-full object-cover opacity-60"
           />
           <div className="absolute inset-0 flex items-center justify-center p-6 text-center">

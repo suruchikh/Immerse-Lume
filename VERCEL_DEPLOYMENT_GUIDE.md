@@ -9,14 +9,14 @@ This project has been pre-configured to be **100% Vercel-Ready**. You do not nee
 1. **Push your code to GitHub / GitLab / Bitbucket**:
    ```bash
    git add .
-   git commit -m "Immerse Lume Luxury Brand Website"
+   git commit -m "IMMERSE lume Luxury Brand Website"
    git push origin main
    ```
 
 2. **Import into Vercel**:
    - Go to [vercel.com](https://vercel.com) and log in.
    - Click **"Add New"** > **"Project"**.
-   - Select your Immerse Lume repository and click **"Import"**.
+   - Select your IMMERSE lume repository and click **"Import"**.
 
 3. **Verify Settings (Vercel automatically detects these from `vercel.json`)**:
    - **Framework Preset**: `Vite`

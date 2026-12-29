@@ -170,7 +170,7 @@ export const AdminResetPassword: React.FC<AdminResetPasswordProps> = ({
       <div className="w-full max-w-md bg-[#242220] border border-[#33302C] p-8 md:p-10 shadow-2xl relative space-y-7">
         <div className="text-center space-y-2">
           <span className="text-[10px] uppercase tracking-[0.28em] text-[#DFC27D] font-medium block">
-            Immerse Lume · Executive Portal
+            IMMERSE lume · Executive Portal
           </span>
           <h1 className="font-serif text-3xl font-normal text-white tracking-wide">
             Reset Your Password

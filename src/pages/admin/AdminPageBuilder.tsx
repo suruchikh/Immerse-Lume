@@ -24,7 +24,7 @@ export const AdminPageBuilder: React.FC<AdminPageBuilderProps> = ({ sections, on
     page: selectedPage,
     sectionKey: `custom_${Date.now().toString().slice(-4)}`,
     title: 'New Editorial Section',
-    subTitle: 'Immerse Lume',
+    subTitle: 'IMMERSE lume',
     content: 'Discover handcrafted natural fragrance and glass vessels created to elevate everyday spaces.',
     mediaUrl: '/src/assets/images/hero_luxury_candle_interior_1793372721571.jpg',
     mediaType: 'image',

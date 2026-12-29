@@ -159,7 +159,7 @@ export const Footer: React.FC<FooterProps> = ({ settings, collections, onNavigat
 
         {/* Bottom bar */}
         <div className="pt-8 flex flex-col md:flex-row items-center justify-between text-[11px] text-[#5C5854] gap-4">
-          <p>{settings.footerCopyright || '© 2026 Immerse Lume. All rights reserved.'}</p>
+          <p>{settings.footerCopyright || '© 2026 IMMERSE lume. All rights reserved.'}</p>
           <div className="flex items-center gap-6">
             <span>Handcrafted in India</span>
             <span>·</span>

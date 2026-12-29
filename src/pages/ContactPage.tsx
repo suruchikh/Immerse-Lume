@@ -50,7 +50,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({ settings }) => {
             Private Concierge
           </span>
           <h1 className="font-serif text-3xl sm:text-5xl md:text-6xl font-medium text-[#1C1B1A]">
-            Connect With Immerse Lume
+            Connect With IMMERSE lume
           </h1>
           <p className="text-xs sm:text-sm md:text-base text-[#5C5854] font-light max-w-xl mx-auto leading-relaxed px-2">
             For bespoke catalogue requests, private retail consultations, interior projects, and corporate gifting commissions.

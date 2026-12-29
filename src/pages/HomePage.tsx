@@ -37,13 +37,13 @@ export const HomePage: React.FC<HomePageProps> = ({
 
   const philosophySection = sections.find((s) => s.sectionKey === 'philosophy') || {
     title: 'Our Philosophy',
-    content: 'At Immerse Lume, we believe that fragrance has the power to transform a space, evoke emotions and turn everyday rituals into cherished experiences. Inspired by the beauty of nature, the warmth of meaningful moments and the timeless appeal of elegant design, we create scented candles that bring together captivating fragrances and beautiful glass vessels.',
+    content: 'At IMMERSE lume, we believe that fragrance has the power to transform a space, evoke emotions and turn everyday rituals into cherished experiences. Inspired by the beauty of nature, the warmth of meaningful moments and the timeless appeal of elegant design, we create scented candles that bring together captivating fragrances and beautiful glass vessels.',
     secondaryContent: 'Our philosophy is simple: create fragrances that inspire you to pause, breathe and immerse yourself in the present.'
   };
 
   const lifestyleSection = sections.find((s) => s.sectionKey === 'lifestyle') || {
     title: 'Create Moments Worth Remembering',
-    content: 'Whether welcoming guests into your home, winding down at twilight, or gifting someone an unforgettable gesture of affection, Immerse Lume creates an atmospheric sanctuary of warmth and tranquility.'
+    content: 'Whether welcoming guests into your home, winding down at twilight, or gifting someone an unforgettable gesture of affection, IMMERSE lume creates an atmospheric sanctuary of warmth and tranquility.'
   };
 
   const statementSection = sections.find((s) => s.sectionKey === 'statement') || {
@@ -65,7 +65,7 @@ export const HomePage: React.FC<HomePageProps> = ({
         <div className="absolute inset-0 z-0">
           <img
             src={heroMedia}
-            alt="Immerse Lume Luxury Atmosphere"
+            alt="IMMERSE lume Luxury Atmosphere"
             className="w-full h-full object-cover object-center opacity-70 scale-100 transition-transform duration-1000"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#1C1B1A] via-[#1C1B1A]/45 to-[#1C1B1A]/35" />
@@ -147,7 +147,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               <div className="aspect-16/10 bg-[#F5EFEB] overflow-hidden shadow-lg border border-[#EAE3D2]">
                 <img
                   src="/assets/images/product_atelier_screw_jar_1793372739090.jpg"
-                  alt="Immerse Lume Handcrafted Candle Vessel"
+                  alt="IMMERSE lume Handcrafted Candle Vessel"
                   className="w-full h-full object-cover object-center"
                 />
               </div>
@@ -352,7 +352,7 @@ export const HomePage: React.FC<HomePageProps> = ({
             Craftsmanship & Intention
           </span>
           <h2 className="font-serif text-2xl sm:text-3xl md:text-5xl font-medium text-[#1C1B1A]">
-            Why Immerse Lume
+            Why IMMERSE lume
           </h2>
           <p className="text-xs sm:text-sm text-[#5C5854] font-light">
             Every creation is grounded in natural ingredients, artisanal vessels, and purposeful fragrance formulation.
@@ -424,7 +424,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                 An Expression of Thoughtful Generosity
               </h2>
               <p className="text-xs sm:text-sm text-[#EAE3D2] font-light leading-relaxed">
-                Whether celebrating wedding celebrations, corporate milestones, or intimate personal occasions, Immerse Lume gift sets arrive in exquisite rigid keepsake boxes with gold foil detailing and handwritten message options.
+                Whether celebrating wedding celebrations, corporate milestones, or intimate personal occasions, IMMERSE lume gift sets arrive in exquisite rigid keepsake boxes with gold foil detailing and handwritten message options.
               </p>
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 pt-2">
                 <button
@@ -446,7 +446,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               <div className="aspect-4/3 bg-[#2E2C29] overflow-hidden shadow-2xl border border-[#3E3A36]">
                 <img
                   src="/assets/images/collection_gift_sets_1793372756741.jpg"
-                  alt="Immerse Lume Luxury Gift Box"
+                  alt="IMMERSE lume Luxury Gift Box"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -458,7 +458,7 @@ export const HomePage: React.FC<HomePageProps> = ({
       {/* 9. FINAL BRAND STATEMENT */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6 text-center space-y-4 sm:space-y-6 pt-6 sm:pt-10">
         <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.3em] text-[#C29B38] font-medium block">
-          Immerse Lume
+          IMMERSE lume
         </span>
         <h2 className="font-serif text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-medium text-[#1C1B1A]">
           {statementSection.title}

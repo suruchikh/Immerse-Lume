@@ -44,7 +44,7 @@ export const GiftingPage: React.FC<GiftingPageProps> = ({
               Unboxing the Art of Presence
             </h2>
             <p className="text-sm text-[#4A4744] font-light leading-relaxed">
-              Every Immerse Lume gift set is designed as a sensory ceremony. Beyond the fragrance itself, the tactile feel of custom paper stock, the gleam of embossed metallic accents, and the ritual of lighting the candle create an indelible memory.
+              Every IMMERSE lume gift set is designed as a sensory ceremony. Beyond the fragrance itself, the tactile feel of custom paper stock, the gleam of embossed metallic accents, and the ritual of lighting the candle create an indelible memory.
             </p>
 
             <div className="space-y-3 pt-2 text-xs text-[#5C5854]">

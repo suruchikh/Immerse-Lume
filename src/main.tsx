@@ -50,7 +50,7 @@ class RootErrorBoundary extends React.Component<ErrorBoundaryProps, ErrorBoundar
         <div className="min-h-screen bg-[#1C1B1A] text-[#FDFBF7] flex items-center justify-center p-6 text-center">
           <div className="max-w-md w-full bg-[#242220] border border-[#33302C] p-8 shadow-2xl space-y-6">
             <span className="text-[10px] uppercase tracking-[0.28em] text-[#DFC27D] font-medium block">
-              Immerse Lume
+              IMMERSE lume
             </span>
             <h2 className="font-serif text-2xl font-normal text-white">
               Temporary Display Recovery

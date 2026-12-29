@@ -64,7 +64,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath, onNavigate, setting
           <button
             onClick={() => handleNavClick('/')}
             className="text-left group cursor-pointer shrink-0 min-h-[44px] flex items-center"
-            aria-label="Immerse Lume Home"
+            aria-label="IMMERSE lume Home"
           >
             <span className="font-serif text-xl sm:text-2xl md:text-3xl tracking-[0.2em] font-medium text-[#1C1B1A] uppercase transition-colors group-hover:text-[#C29B38] whitespace-nowrap">
               {settings.logoText || 'IMMERSE LUME'}
@@ -255,7 +255,7 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath, onNavigate, setting
 
           {/* Mobile Footer Note */}
           <div className="px-6 pt-4 text-center text-[11px] text-[#8A7E72] border-t border-[#EAE3D2]/60">
-            <p className="font-serif italic">Immerse Lume · Elevate Every Moment</p>
+            <p className="font-serif italic">IMMERSE lume · Elevate Every Moment</p>
           </div>
         </div>
       )}

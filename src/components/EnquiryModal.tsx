@@ -75,7 +75,7 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({ isOpen, onClose, def
 
         <div className="space-y-2 mb-6 pr-6">
           <span className="text-[10px] sm:text-[11px] uppercase tracking-[0.24em] text-[#C29B38] font-medium block">
-            Immerse Lume Concierge
+            IMMERSE lume Concierge
           </span>
           <h3 className="font-serif text-2xl sm:text-3xl font-medium text-[#1C1B1A] leading-snug">
             Private Consultation & Gifting
@@ -92,7 +92,7 @@ export const EnquiryModal: React.FC<EnquiryModalProps> = ({ isOpen, onClose, def
               Enquiry Received
             </h4>
             <p className="text-xs text-[#5C5854] max-w-xs mx-auto leading-relaxed">
-              Thank you for connecting with Immerse Lume. Our concierge team has received your message and will be in touch shortly.
+              Thank you for connecting with IMMERSE lume. Our concierge team has received your message and will be in touch shortly.
             </p>
           </div>
         ) : (

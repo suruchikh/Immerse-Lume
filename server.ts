@@ -26,7 +26,7 @@ async function startServer() {
   }
 
   app.listen(PORT, '0.0.0.0', () => {
-    console.log(`Immerse Lume server running at http://0.0.0.0:${PORT}`);
+    console.log(`IMMERSE lume server running at http://0.0.0.0:${PORT}`);
   });
 }
 

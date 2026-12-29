@@ -8,7 +8,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     category: 'Glass Candles',
     subCategory: 'Classic Glass Vessels',
     shortDescription: 'Hand-poured natural soy wax housed in a luxurious glass jar with an elegant screw lid.',
-    fullDescription: 'The Atelier Jar is the quintessential expression of Immerse Lume craftsmanship. Poured by hand with pure soy wax and blended with botanical fragrance oils, this 210g candle provides an even, clean burn for up to 40 hours. The tactile screw lid preserves fragrance intensity between uses and doubles as a heat-resistant pedestal.',
+    fullDescription: 'The Atelier Jar is the quintessential expression of IMMERSE lume craftsmanship. Poured by hand with pure soy wax and blended with botanical fragrance oils, this 210g candle provides an even, clean burn for up to 40 hours. The tactile screw lid preserves fragrance intensity between uses and doubles as a heat-resistant pedestal.',
     images: [
       '/assets/images/product_atelier_screw_jar_1793372739090.jpg',
       '/assets/images/hero_luxury_candle_interior_1793372721571.jpg'
@@ -190,7 +190,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     category: 'Diffuser Oils',
     subCategory: 'Concentrated Essence',
     shortDescription: 'Pure botanical fragrance concentrate with precision glass dropper for ultrasonic diffusers.',
-    fullDescription: 'Our purest distillation of signature Immerse Lume accords. A few drops into an ultrasonic mist diffuser or oil burner immediately infuses large living areas with soothing, transportive aroma.',
+    fullDescription: 'Our purest distillation of signature IMMERSE lume accords. A few drops into an ultrasonic mist diffuser or oil burner immediately infuses large living areas with soothing, transportive aroma.',
     images: [
       '/assets/images/collection_reed_diffusers_1793372755402.jpg'
     ],
@@ -219,7 +219,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     category: 'Gift Sets',
     subCategory: 'Luxury Gift Packaging',
     shortDescription: 'Couture ivory presentation box adorned with gold foil embossing and raw silk ribbons.',
-    fullDescription: 'Crafted for weddings, corporate gifting, and intimate milestone celebrations. The Bespoke Signature Gift Box presents a curated duet or quartet of Immerse Lume candles and diffusers, enveloped in weighted tissue and sealed with our insignia wax seal.',
+    fullDescription: 'Crafted for weddings, corporate gifting, and intimate milestone celebrations. The Bespoke Signature Gift Box presents a curated duet or quartet of IMMERSE lume candles and diffusers, enveloped in weighted tissue and sealed with our insignia wax seal.',
     images: [
       '/assets/images/collection_gift_sets_1793372756741.jpg'
     ],
@@ -374,7 +374,7 @@ export const INITIAL_SECTIONS: PageSection[] = [
     page: 'home',
     sectionKey: 'hero',
     title: 'The Art of Living in the Moment',
-    subTitle: 'Immerse Lume Luxury Fragrance',
+    subTitle: 'IMMERSE lume Luxury Fragrance',
     content: 'Discover the art of fragrance, thoughtfully crafted to transform everyday spaces into extraordinary experiences.',
     mediaUrl: '/assets/images/hero_luxury_candle_interior_1793372721571.jpg',
     mediaType: 'image',
@@ -392,7 +392,7 @@ export const INITIAL_SECTIONS: PageSection[] = [
     sectionKey: 'philosophy',
     title: 'Our Philosophy',
     subTitle: 'Elevate Every Moment',
-    content: 'At Immerse Lume, we believe that fragrance has the power to transform a space, evoke emotions and turn everyday rituals into cherished experiences. Inspired by the beauty of nature, the warmth of meaningful moments and the timeless appeal of elegant design, we create scented candles that bring together captivating fragrances and beautiful glass vessels.',
+    content: 'At IMMERSE lume, we believe that fragrance has the power to transform a space, evoke emotions and turn everyday rituals into cherished experiences. Inspired by the beauty of nature, the warmth of meaningful moments and the timeless appeal of elegant design, we create scented candles that bring together captivating fragrances and beautiful glass vessels.',
     secondaryContent: 'Our philosophy is simple: create fragrances that inspire you to pause, breathe and immerse yourself in the present.',
     mediaUrl: '/assets/images/product_atelier_screw_jar_1793372739090.jpg',
     mediaType: 'image',
@@ -408,7 +408,7 @@ export const INITIAL_SECTIONS: PageSection[] = [
     sectionKey: 'lifestyle',
     title: 'Create Moments Worth Remembering',
     subTitle: 'Lifestyle Editorial',
-    content: 'Whether welcoming guests into your home, winding down at twilight, or gifting someone an unforgettable gesture of affection, Immerse Lume creates an atmospheric sanctuary of warmth and tranquility.',
+    content: 'Whether welcoming guests into your home, winding down at twilight, or gifting someone an unforgettable gesture of affection, IMMERSE lume creates an atmospheric sanctuary of warmth and tranquility.',
     mediaUrl: '/assets/images/hero_luxury_candle_interior_1793372721571.jpg',
     mediaType: 'image',
     buttonText: 'Explore Fragrance Notes',
@@ -422,7 +422,7 @@ export const INITIAL_SECTIONS: PageSection[] = [
     page: 'home',
     sectionKey: 'statement',
     title: 'Immerse Yourself in the Extraordinary.',
-    subTitle: 'Immerse Lume',
+    subTitle: 'IMMERSE lume',
     content: 'Handcrafted natural soy wax candles and botanical diffusers created with quiet sophistication and artistic purpose.',
     buttonText: 'Contact for Enquiries',
     buttonLink: '/contact',
@@ -433,7 +433,7 @@ export const INITIAL_SECTIONS: PageSection[] = [
 ];
 
 export const INITIAL_GLOBAL_SETTINGS: GlobalSettings = {
-  siteName: 'Immerse Lume',
+  siteName: 'IMMERSE lume',
   tagline: 'Elevate Every Moment.',
   announcementBar: {
     text: 'Complimentary bespoke gift presentation on all celebratory orders · Handcrafted in India',
@@ -444,14 +444,14 @@ export const INITIAL_GLOBAL_SETTINGS: GlobalSettings = {
   logoImage: '',
   contactEmail: 'concierge@immerselume.com',
   contactPhone: '+91 98200 12345',
-  contactAddress: 'Studio Immerse Lume, Mumbai & New Delhi, India',
+  contactAddress: 'Studio IMMERSE lume, Mumbai & New Delhi, India',
   instagramUrl: 'https://instagram.com/immerselume',
-  footerCopyright: '© 2026 Immerse Lume. All rights reserved.',
+  footerCopyright: '© 2026 IMMERSE lume. All rights reserved.',
   footerDescription: 'Luxury home fragrance house creating scented candles, diffusers, and sensory vessels inspired by the art of living in the moment.',
   seo: {
-    metaTitle: 'Immerse Lume | Luxury Home Fragrance — Elevate Every Moment',
+    metaTitle: 'IMMERSE lume | Luxury Home Fragrance — Elevate Every Moment',
     metaDescription: 'Discover luxury scented candles, glass vessels, reed diffusers, and signature fragrances crafted from natural soy wax.',
-    keywords: 'luxury candles, home fragrance, soy wax candles, reed diffusers, artisan glass vessels, Immerse Lume',
+    keywords: 'luxury candles, home fragrance, soy wax candles, reed diffusers, artisan glass vessels, IMMERSE lume',
     ogImage: '/assets/images/hero_luxury_candle_interior_1793372721571.jpg'
   }
 };

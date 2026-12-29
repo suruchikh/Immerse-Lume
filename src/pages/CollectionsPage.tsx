@@ -48,7 +48,7 @@ export const CollectionsPage: React.FC<CollectionsPageProps> = ({
             Product Catalogue
           </span>
           <h1 className="font-serif text-3xl sm:text-5xl md:text-6xl font-medium text-[#1C1B1A]">
-            The Immerse Lume Collections
+            The IMMERSE lume Collections
           </h1>
           <p className="text-xs sm:text-sm text-[#5C5854] font-light max-w-xl mx-auto leading-relaxed px-2">
             {activeCollectionInfo
@@ -141,7 +141,7 @@ export const CollectionsPage: React.FC<CollectionsPageProps> = ({
       {/* Catalogue Note */}
       <section className="max-w-3xl mx-auto px-4 sm:px-6 text-center space-y-2 pt-4">
         <p className="text-xs text-[#8A7E72] font-light">
-          Immerse Lume candles are produced in small artisanal batches to maintain maximum fragrance saturation. Bespoke orders and custom gifting boxes can be requested via our concierge.
+          IMMERSE lume candles are produced in small artisanal batches to maintain maximum fragrance saturation. Bespoke orders and custom gifting boxes can be requested via our concierge.
         </p>
       </section>
     </div>

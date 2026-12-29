@@ -186,7 +186,7 @@ export const AdminEnquiries: React.FC<AdminEnquiriesProps> = ({ enquiries, onRef
               {/* Action reply button */}
               <div className="pt-2">
                 <a
-                  href={`mailto:${activeEnquiry.email}?subject=Re: Immerse Lume Concierge — ${encodeURIComponent(activeEnquiry.subject)}`}
+                  href={`mailto:${activeEnquiry.email}?subject=Re: IMMERSE lume Concierge — ${encodeURIComponent(activeEnquiry.subject)}`}
                   className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#DFC27D] hover:bg-[#C29B38] text-[#1C1B1A] text-xs uppercase tracking-wider font-semibold transition-colors"
                 >
                   <Mail className="w-4 h-4" />
