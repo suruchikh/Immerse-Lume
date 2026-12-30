@@ -448,7 +448,7 @@ export const initialData = {
       shortDescription: 'Sparkle glass candle that shimmers with celestial luminescence when lit.',
       fullDescription: 'Designed for celebrations and enchanting evenings, the Stardust Jar features an ethereal sparkle glass finish. The candlelight gently reflects off microscopic golden and metallic pigments, creating a warm, ambient warmth that transforms any living space into a tranquil sanctuary.',
       images: [
-        '/assets/images/product_stardust_sparkle_jar_1793372741046.jpg'
+        '/assets/images/product_stardust_sparkle_jar_1793372741047.jpg'
       ],
       fragrances: ['Crimson Canopy', 'Petals in the Hearth', 'Orchid Pod'],
       colours: ['Sparkle Pink', 'Copper', 'Silver'],
@@ -901,7 +901,7 @@ export const initialData = {
     {
       id: 'med_8',
       name: 'product_stardust_sparkle_jar.jpg',
-      url: '/assets/images/product_stardust_sparkle_jar_1793372741046.jpg',
+      url: '/assets/images/product_stardust_sparkle_jar_1793372741047.jpg',
       type: 'image',
       folder: 'Products',
       size: '890 KB',
