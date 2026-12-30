@@ -532,7 +532,7 @@ export const INITIAL_MEDIA: MediaItem[] = [
   {
     id: 'med_8',
     name: 'product_stardust_sparkle_jar.jpg',
-    url: '/assets/images/product_stardust_sparkle_jar_17933727.jpg',
+    url: '/assets/images/product_stardust_sparkle_jar_1793372741047.jpg',
     type: 'image',
     folder: 'Products',
     size: '890 KB',
